@@ -6,8 +6,7 @@ A beginner Python program that compares two short DNA sequences position by posi
 - Checks that both sequences have the same length
 - Marks matches with '|' and mismatches with '.'
 - Shows the number of matches and mismatches, the mismatch positions and the percentage identity 
-- Compares three pairs of sequences upon input by the user
-
+- Compares three pairs of sequences entered by the user
 ## How to run
 Requires Python 3.7 +
 
