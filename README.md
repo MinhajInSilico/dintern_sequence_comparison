@@ -12,8 +12,14 @@ A beginner Python program that compares two short DNA sequences position by posi
 Requires Python 3.7 +
 
 ## Percentage Identity
-Percentage identity is calculated by using the formula:
-    identity = (matching positions / sequence length) x 100
+
+Percentage identity measures the proportion of positions at which two equal-length sequences have the same base:
+
+$$
+\text{Percentage identity} = \frac{\text{Number of matching positions}}{\text{Sequence length}} \times 100
+$$
+
+For example, 22 matches in a 25-base sequence give an identity of 88%.
 
 ## Key concepts
 Sequence similarity, Mismatches, Percentage identity
