@@ -27,5 +27,8 @@ Sequence similarity, Mismatches, Percentage identity
 ## Limitation
 The sequences are not aligned, so insertions and deletions are not handled
 
+## Author
+Minhaj Kauser
+
 ## Sample output
 ![Output](output.png)
